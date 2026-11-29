@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A personal portfolio for Renz Saac, a computer science student learning web development."
+    />
+    <meta name="theme-color" content="#f5f7fa" />
+    <title>Home | Renz Saac</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <!-- Brand -->
+      <a class="brand" href="index.html" aria-label="Renz Saac home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-copy"
+          ><span class="brand-name">RENZ SAAC</span
+          ><span class="brand-subtitle">Computer Science Student</span></span
+        >
+      </a>
+
+      <!-- Main navigation -->
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="top-nav-link active" href="index.html" aria-current="page"
+          >Home</a
+        >
+        <a class="top-nav-link" href="about.html">About</a>
+        <a class="top-nav-link" href="projects.html">Projects</a>
+        <a class="top-nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Dark mode -->
+      <div class="topbar-actions">
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span
+          ><span class="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="app-shell" id="main-content">
+      <section class="page-content">
+        <!-- Hero section -->
+        <div class="portfolio-hero">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="hero-dot"></span> HELLO, WELCOME TO MY PORTFOLIO
+            </p>
+            <h1>
+              Hi, I’m Renz.<br /><span class="hero-accent"
+                >I’m learning to build for the web.</span
+              >
+            </h1>
+            <p class="hero-description">
+              I’m a computer science student exploring web development one
+              project at a time. This is where I share what I’m learning, what
+              I’ve made, and what I hope to build next.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="projects.html"
+                >Explore my projects <span aria-hidden="true">→</span></a
+              >
+              <a class="text-link hero-about-link" href="about.html"
+                >A little about me <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+
+          <div class="hero-art" aria-label="Decorative initials illustration">
+            <div class="hero-monogram">R</div>
+          </div>
+        </div>
+
+        <!-- Learning journey section -->
+        <section class="portfolio-section" aria-labelledby="focus-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">MY LEARNING JOURNEY</p>
+              <h2 id="focus-heading">What I’m focusing on</h2>
+            </div>
+            <span class="section-aside">Growing one step at a time</span>
+          </div>
+          <div class="focus-grid">
+            <article class="focus-card">
+              <span class="focus-icon icon-blue" aria-hidden="true">⌘</span>
+              <h3>Web foundations</h3>
+              <p>
+                Practicing semantic HTML and organizing content into clear,
+                accessible pages.
+              </p>
+              <span class="focus-number">01</span>
+            </article>
+            <article class="focus-card">
+              <span class="focus-icon icon-purple" aria-hidden="true">✳</span>
+              <h3>Visual design</h3>
+              <p>
+                Exploring CSS layouts, color, typography, and responsive design.
+              </p>
+              <span class="focus-number">02</span>
+            </article>
+            <article class="focus-card">
+              <span class="focus-icon icon-green" aria-hidden="true"
+                >〈/〉</span
+              >
+              <h3>Interactive ideas</h3>
+              <p>
+                Learning how JavaScript can make a website more useful and
+                engaging.
+              </p>
+              <span class="focus-number">03</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- Featured projects section -->
+        <section class="featured-section" aria-labelledby="featured-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A FEW THINGS I’M MAKING</p>
+              <h2 id="featured-heading">Featured projects</h2>
+            </div>
+            <a class="text-link" href="projects.html"
+              >See all projects <span aria-hidden="true">→</span></a
+            >
+          </div>
+          <div class="featured-grid">
+            <a class="project-card" href="projects.html#portfolio-project">
+              <div class="project-preview preview-portfolio">
+                <span class="preview-window"
+                  ><i></i><i></i><i></i><span>my-portfolio</span
+                  ><b>Building my corner<br />of the web.</b></span
+                >
+              </div>
+              <div class="project-card-copy">
+                <div>
+                  <h3>Personal Portfolio</h3>
+                  <span class="project-status">In progress</span>
+                </div>
+                <p>A home for my story, skills, and projects.</p>
+                <span class="tag-list"
+                  ><span>HTML</span><span>CSS</span
+                  ><span>JavaScript</span></span
+                >
+              </div>
+            </a>
+            <a class="project-card" href="projects.html#study-project">
+              <div class="project-preview preview-study">
+                <div class="preview-study-card">
+                  <span>STUDY NOTES</span><b>Learn a little<br />every day.</b
+                  ><i>↗</i>
+                </div>
+              </div>
+              <div class="project-card-copy">
+                <div>
+                  <h3>Study Notes Page</h3>
+                  <span class="project-status status-idea">Practice idea</span>
+                </div>
+                <p>A simple page for collecting and organizing class notes.</p>
+                <span class="tag-list"><span>HTML</span><span>CSS</span></span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+          <span>Renz Saac</span
+          ><span>Made while learning, one step at a time.</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>

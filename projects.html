@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Browse practice projects and learning ideas from Renz Saac."
+    />
+    <meta name="theme-color" content="#f5f7fa" />
+    <title>Projects | Renz Saac</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Renz Saac home"
+        ><span class="brand-mark" aria-hidden="true">R</span
+        ><span class="brand-copy"
+          ><span class="brand-name">RENZ SAAC</span
+          ><span class="brand-subtitle">Computer Science Student</span></span
+        ></a
+      >
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="top-nav-link" href="index.html">Home</a>
+        <a class="top-nav-link" href="about.html">About</a>
+        <a class="top-nav-link active" href="projects.html" aria-current="page"
+          >Projects</a
+        >
+        <a class="top-nav-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="topbar-actions">
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span
+          ><span class="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </header>
+    <main class="app-shell" id="main-content">
+      <section class="page-content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">LEARNING BY MAKING</p>
+            <h1>Projects</h1>
+            <p class="page-intro">
+              Practice work, experiments, and ideas I’d like to explore.
+            </p>
+          </div>
+        </div>
+        <section
+          class="panel projects-panel"
+          aria-labelledby="project-list-heading"
+        >
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">MY WORKBENCH</p>
+              <h2 id="project-list-heading">A growing collection</h2>
+            </div>
+            <span class="record-count" data-project-count>4 projects</span>
+          </div>
+
+          <div class="project-grid" data-project-grid>
+            <article
+              class="project-tile"
+              id="portfolio-project"
+              data-project-category="html-css javascript"
+            >
+              <div class="tile-visual preview-portfolio">
+                <span class="preview-window"
+                  ><i></i><i></i><i></i><span>my-portfolio</span
+                  ><b>Building my corner<br />of the web.</b></span
+                >
+              </div>
+              <div class="tile-content">
+                <div class="tile-title-row">
+                  <h3>Personal Portfolio</h3>
+                  <span class="project-status">In progress</span>
+                </div>
+                <p>
+                  This website: a place to share my learning journey, practice
+                  responsive layouts, and collect future work.
+                </p>
+                <span class="tag-list"
+                  ><span>HTML</span><span>CSS</span
+                  ><span>JavaScript</span></span
+                >
+                <p class="project-learning">
+                  <strong>Learning focus:</strong> page structure, responsive
+                  design, and small interactive features.
+                </p>
+              </div>
+            </article>
+            <article
+              class="project-tile"
+              id="study-project"
+              data-project-category="html-css"
+            >
+              <div class="tile-visual preview-study">
+                <div class="preview-study-card">
+                  <span>STUDY NOTES</span><b>Learn a little<br />every day.</b
+                  ><i>↗</i>
+                </div>
+              </div>
+              <div class="tile-content">
+                <div class="tile-title-row">
+                  <h3>Study Notes Page</h3>
+                  <span class="project-status status-idea">Practice idea</span>
+                </div>
+                <p>
+                  A calm, easy-to-read layout for collecting class notes and
+                  links to useful resources.
+                </p>
+                <span class="tag-list"><span>HTML</span><span>CSS</span></span>
+                <p class="project-learning">
+                  <strong>Learning focus:</strong> typography, spacing, and
+                  organizing information.
+                </p>
+              </div>
+            </article>
+            <article class="project-tile" data-project-category="javascript">
+              <div class="tile-visual preview-checklist">
+                <div class="mini-checklist">
+                  <span>MY TASKS</span><b><i>✓</i> Plan a small project</b
+                  ><b><i></i> Write the page structure</b
+                  ><b><i></i> Add a little style</b>
+                </div>
+              </div>
+              <div class="tile-content">
+                <div class="tile-title-row">
+                  <h3>Weekly Study Checklist</h3>
+                  <span class="project-status status-idea">Practice idea</span>
+                </div>
+                <p>
+                  A tiny task tracker that makes it easier to plan study
+                  sessions and celebrate progress.
+                </p>
+                <span class="tag-list"
+                  ><span>JavaScript</span><span>HTML</span
+                  ><span>CSS</span></span
+                >
+                <p class="project-learning">
+                  <strong>Learning focus:</strong> events, browser storage, and
+                  form controls.
+                </p>
+              </div>
+            </article>
+            <article
+              class="project-tile"
+              data-project-category="html-css javascript"
+            >
+              <div class="tile-visual preview-color">
+                <div class="color-preview">
+                  <span></span><span></span><span></span><b>COLOR NOTES</b
+                  ><small>Find a palette. Set a mood.</small>
+                </div>
+              </div>
+              <div class="tile-content">
+                <div class="tile-title-row">
+                  <h3>Color Palette Explorer</h3>
+                  <span class="project-status status-idea">Future idea</span>
+                </div>
+                <p>
+                  An interactive playground for trying out color combinations
+                  for future web pages.
+                </p>
+                <span class="tag-list"
+                  ><span>JavaScript</span><span>CSS</span></span
+                >
+                <p class="project-learning">
+                  <strong>Learning focus:</strong> updating page styles through
+                  JavaScript.
+                </p>
+              </div>
+            </article>
+          </div>
+          <p class="empty-state" data-project-empty hidden>
+            No projects in this category yet.
+          </p>
+          <p class="data-note">
+            Some entries are project ideas rather than finished work. Update
+            each status and description as your work develops.
+          </p>
+        </section>
+        <footer class="page-footer">
+          <span>Renz Saac</span
+          ><span>Made while learning, one step at a time.</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>

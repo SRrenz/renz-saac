@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Learn about Renz Saac, a computer science student and aspiring web developer."
+    />
+    <meta name="theme-color" content="#f5f7fa" />
+    <title>About Me | Renz Saac</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Renz Saac home"
+        ><span class="brand-mark" aria-hidden="true">R</span
+        ><span class="brand-copy"
+          ><span class="brand-name">RENZ SAAC</span
+          ><span class="brand-subtitle">Computer Science Student</span></span
+        ></a
+      >
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="top-nav-link" href="index.html">Home</a>
+        <a class="top-nav-link active" href="about.html" aria-current="page"
+          >About</a
+        >
+        <a class="top-nav-link" href="projects.html">Projects</a>
+        <a class="top-nav-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="topbar-actions">
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span
+          ><span class="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </header>
+    <main class="app-shell" id="main-content">
+      <section class="page-content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">A LITTLE BACKGROUND</p>
+            <h1>About me</h1>
+            <p class="page-intro">The person behind the practice projects.</p>
+          </div>
+        </div>
+        <section class="panel about-intro">
+          <div class="about-monogram" aria-hidden="true">R<span>.</span></div>
+          <div>
+            <p class="eyebrow">NICE TO MEET YOU</p>
+            <h2>I’m Renz, a student with a growing interest in the web.</h2>
+            <p>
+              I’m studying computer science and building my skills as I go. I
+              enjoy taking an idea, learning the tools I need, and turning it
+              into something I can share. This portfolio is a snapshot of that
+              process—not a finished story.
+            </p>
+            <p>
+              Right now, I’m focusing on the fundamentals: writing clear HTML,
+              styling pages with CSS, and adding small interactions with
+              JavaScript.
+            </p>
+          </div>
+        </section>
+        <div class="about-grid">
+          <section class="panel about-panel" aria-labelledby="learning-heading">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">WHAT I’M LEARNING</p>
+                <h2 id="learning-heading">Skills in progress</h2>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>HTML</span><span>Learning</span>
+                </div>
+                <div class="skill-track">
+                  <span class="skill-fill fill-blue" style="width: 65%"></span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>CSS</span><span>Learning</span>
+                </div>
+                <div class="skill-track">
+                  <span
+                    class="skill-fill fill-purple"
+                    style="width: 55%"
+                  ></span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>JavaScript</span><span>Exploring</span>
+                </div>
+                <div class="skill-track">
+                  <span class="skill-fill fill-green" style="width: 35%"></span>
+                </div>
+              </div>
+            </div>
+            <p class="data-note">
+              Progress bars are visual placeholders—adjust them to reflect your
+              own learning.
+            </p>
+          </section>
+          <section
+            class="panel about-panel"
+            aria-labelledby="interests-heading"
+          >
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">OUTSIDE THE CODE</p>
+                <h2 id="interests-heading">Things I enjoy</h2>
+              </div>
+            </div>
+            <ul class="interest-list">
+              <li>
+                <span class="interest-mark">✦</span
+                ><span
+                  ><strong>Learning by doing</strong
+                  ><small>Trying ideas out with small projects.</small></span
+                >
+              </li>
+              <li>
+                <span class="interest-mark">◌</span
+                ><span
+                  ><strong>Creative problem-solving</strong
+                  ><small>Finding a clear way through a challenge.</small></span
+                >
+              </li>
+              <li>
+                <span class="interest-mark">↗</span
+                ><span
+                  ><strong>Discovering the web</strong
+                  ><small
+                    >Noticing the details behind useful websites.</small
+                  ></span
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
+        <section class="journey-banner">
+          <div>
+            <p class="eyebrow">THE NEXT STEP</p>
+            <h2>Every project is a chance to learn something new.</h2>
+            <p>
+              I’m building this portfolio as I grow—there’s always room for the
+              next idea.
+            </p>
+          </div>
+          <a class="button button-primary" href="projects.html"
+            >See what I’m making <span aria-hidden="true">→</span></a
+          >
+        </section>
+        <footer class="page-footer">
+          <span>Renz Saac</span
+          ><span>Made while learning, one step at a time.</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>

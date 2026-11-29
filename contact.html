@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Contact Renz Saac about learning, collaboration, or portfolio projects."
+    />
+    <meta name="theme-color" content="#f5f7fa" />
+    <title>Contact | Renz Saac</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Renz Saac home"
+        ><span class="brand-mark" aria-hidden="true">R</span
+        ><span class="brand-copy"
+          ><span class="brand-name">RENZ SAAC</span
+          ><span class="brand-subtitle">Computer Science Student</span></span
+        ></a
+      >
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="top-nav-link" href="index.html">Home</a>
+        <a class="top-nav-link" href="about.html">About</a>
+        <a class="top-nav-link" href="projects.html">Projects</a>
+        <a class="top-nav-link active" href="contact.html" aria-current="page"
+          >Contact</a
+        >
+      </nav>
+      <div class="topbar-actions">
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span
+          ><span class="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </header>
+    <main class="app-shell" id="main-content">
+      <section class="page-content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">SAY HELLO</p>
+            <h1>Let’s connect</h1>
+            <p class="page-intro">
+              Have a question, an idea, or a recommendation for what I should
+              learn next?
+            </p>
+          </div>
+        </div>
+        <div class="contact-grid">
+          <section
+            class="panel contact-message"
+            aria-labelledby="contact-heading"
+          >
+            <p class="eyebrow">DROP A NOTE</p>
+            <h2 id="contact-heading">I’d love to hear from you.</h2>
+            <p>
+              This portfolio is a learning project. Add your preferred contact
+              details here before sharing it publicly.
+            </p>
+            <div class="contact-detail">
+              <span class="contact-icon" aria-hidden="true">✉</span
+              ><span
+                ><small>EMAIL</small><strong>renzsaac@gmail.com</strong></span
+              >
+            </div>
+            <div class="contact-detail">
+              <span class="contact-icon contact-icon-social" aria-hidden="true"
+                >↗</span
+              ><span><small>FACEBOOK</small><strong>Renz Saac</strong></span>
+            </div>
+            <p class="contact-note">
+              Keep personal details private until you’re ready to publish them.
+            </p>
+          </section>
+          <section
+            class="panel contact-form-panel"
+            aria-labelledby="message-heading"
+          >
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">MESSAGE FORM</p>
+                <h2 id="message-heading">Write a message</h2>
+              </div>
+            </div>
+            <form data-contact-form>
+              <label class="form-field"
+                >Your name<input
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="How should I address you?"
+                  required
+              /></label>
+              <label class="form-field"
+                >Your email<input
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+              /></label>
+              <label class="form-field"
+                >Message<textarea
+                  name="message"
+                  rows="4"
+                  placeholder="What would you like to say?"
+                  required
+                ></textarea>
+              </label>
+              <button class="button button-primary" type="submit">
+                Preview message <span aria-hidden="true">→</span>
+              </button>
+            </form>
+            <p class="form-status" data-form-status aria-live="polite">
+              Demo only: this form does not send or store messages.
+            </p>
+          </section>
+        </div>
+        <footer class="page-footer">
+          <span>Renz Saac</span
+          ><span>Made while learning, one step at a time.</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
